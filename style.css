@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Figtree;
+}
+
+:root {
+    --card-color: hsl(0, 0%, 100%);
+    --bg-color: hsl(47, 88%, 63%);
+    --text-color-p: hsl(0, 0%, 42%);
+    --text-color-bold: hsl(0, 0%, 7%);
+}
+
+body {
+    height: 100vh;
+    background-color: var(--bg-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.card {
+ background-color: var(--card-color);
+ width: 90%;
+ max-width: 382px;
+ max-height: 522px;
+ padding: 1.5rem;
+ border-radius: 1.3rem;
+ display: flex;
+ flex-direction: column;
+ border: 1px solid black;
+ box-shadow: 8px 8px;
+ overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.container h2 {
+    font-weight: 800;
+    color: var(--text-color-bold);
+    white-space: nowrap;
+    transition: 0.1s;
+}
+
+.container h2:hover {
+    color: var(--bg-color);
+}
+
+.container p {
+    font-weight: 500;
+    color: var(--text-color-p);
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    height: fit-content;
+}
+
+.author img {
+    height: 32px;
+    width: 32px;
+    object-fit: cover;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.author p {
+    font-weight: 800;
+    color: var(--text-color-bold);
+    margin-left: 12px;
+}
+
+.container .date {
+    color: var(--text-color-bold);
+    font-weight: 500;
+}
+
+.container .learning {
+    padding: 4px 12px 4px 12px;
+    background-color: var(--bg-color);
+    height: fit-content;
+    width: fit-content;
+    border-radius: 4px;
+    color: var(--text-color-bold);
+    font-weight: 800;
+}
